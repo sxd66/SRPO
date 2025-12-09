@@ -1,0 +1,8 @@
+dataset_name: "openbmb/UltraFeedback"
+output_dir: "./output"
+num_prompts: 500
+
+learning_rate: 5.0e-6
+batch_size: 16
+gradient_accumulation_steps: 4
+beta: 0.1
